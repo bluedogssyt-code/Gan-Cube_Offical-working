@@ -1,0 +1,746 @@
+{
+  "cases": [
+    {
+      "id": "beginner-cross",
+      "name": "Beginner Cross",
+      "category": "Beginner",
+      "algorithm": "F R U R' U' F'",
+      "scramble": "F U R U' R' F'"
+    },
+    {
+      "id": "beginner-corner",
+      "name": "Beginner Corner Insert",
+      "category": "Beginner",
+      "algorithm": "R U R' U'",
+      "scramble": "U R U' R'"
+    },
+    {
+      "id": "cfop-2look-oll",
+      "name": "2-Look OLL (Sune)",
+      "category": "CFOP",
+      "algorithm": "R U R' U R U2 R'",
+      "scramble": "R U2 R' U' R U' R'"
+    },
+    {
+      "id": "cfop-2look-pll",
+      "name": "2-Look PLL (Ua)",
+      "category": "CFOP",
+      "algorithm": "R U' R U R U R U' R' U' R2",
+      "scramble": "R2 U R U R' U' R' U' R' U R'"
+    },
+    {
+      "id": "f2l-1",
+      "name": "F2L Case 1",
+      "category": "F2L",
+      "algorithm": "U R U' R' U' F' U F",
+      "scramble": "R U' R' U' F' U F U"
+    },
+    {
+      "id": "f2l-2",
+      "name": "F2L Case 2",
+      "category": "F2L",
+      "algorithm": "U' L' U L U F U' F'",
+      "scramble": "L' U L U F U' F' U'"
+    },
+    {
+      "id": "f2l-3",
+      "name": "F2L Case 3",
+      "category": "F2L",
+      "algorithm": "R U R'",
+      "scramble": "R U' R' U"
+    },
+    {
+      "id": "f2l-4",
+      "name": "F2L Case 4",
+      "category": "F2L",
+      "algorithm": "U R U' R' U' R U R'",
+      "scramble": "R U' R' U R U' R'"
+    },
+    {
+      "id": "f2l-5",
+      "name": "F2L Case 5",
+      "category": "F2L",
+      "algorithm": "U' L' U L U L' U' L",
+      "scramble": "L' U L U' L' U L"
+    },
+    {
+      "id": "f2l-6",
+      "name": "F2L Case 6",
+      "category": "F2L",
+      "algorithm": "R U2 R' U R U' R'",
+      "scramble": "R U R' U' R U2 R'"
+    },
+    {
+      "id": "f2l-7",
+      "name": "F2L Case 7",
+      "category": "F2L",
+      "algorithm": "L' U2 L U' L' U L",
+      "scramble": "L' U L U L' U2 L"
+    },
+    {
+      "id": "f2l-8",
+      "name": "F2L Case 8",
+      "category": "F2L",
+      "algorithm": "U R U' R' U R U' R'",
+      "scramble": "R U' R' U R U' R'"
+    },
+    {
+      "id": "f2l-9",
+      "name": "F2L Case 9",
+      "category": "F2L",
+      "algorithm": "R U' R' U2 R U' R'",
+      "scramble": "R U R' U2 R U R'"
+    },
+    {
+      "id": "f2l-10",
+      "name": "F2L Case 10",
+      "category": "F2L",
+      "algorithm": "U' L' U2 L U' L' U L",
+      "scramble": "L' U L U2 L' U L"
+    },
+    {
+      "id": "f2l-11",
+      "name": "F2L Case 11",
+      "category": "F2L",
+      "algorithm": "R U R' U' R U R'",
+      "scramble": "R U' R' U R U' R'"
+    },
+    {
+      "id": "f2l-12",
+      "name": "F2L Case 12",
+      "category": "F2L",
+      "algorithm": "U' L' U L U' L' U L",
+      "scramble": "L' U L U' L' U L"
+    },
+    {
+      "id": "f2l-13",
+      "name": "F2L Case 13",
+      "category": "F2L",
+      "algorithm": "R U R' U' R U2 R'",
+      "scramble": "R U2 R' U R U' R'"
+    },
+    {
+      "id": "f2l-14",
+      "name": "F2L Case 14",
+      "category": "F2L",
+      "algorithm": "L' U' L U L' U2 L",
+      "scramble": "L' U2 L U' L' U L"
+    },
+    {
+      "id": "f2l-15",
+      "name": "F2L Case 15",
+      "category": "F2L",
+      "algorithm": "U R U2 R' U R U' R'",
+      "scramble": "R U R' U' R U2 R'"
+    },
+    {
+      "id": "f2l-16",
+      "name": "F2L Case 16",
+      "category": "F2L",
+      "algorithm": "U' L' U2 L U' L' U L",
+      "scramble": "L' U L U L' U2 L"
+    },
+    {
+      "id": "f2l-17",
+      "name": "F2L Case 17",
+      "category": "F2L",
+      "algorithm": "R U' R' U' R U R'",
+      "scramble": "R U' R' U R U R'"
+    },
+    {
+      "id": "f2l-18",
+      "name": "F2L Case 18",
+      "category": "F2L",
+      "algorithm": "L' U L U L' U' L",
+      "scramble": "L' U L U' L' U' L"
+    },
+    {
+      "id": "f2l-19",
+      "name": "F2L Case 19",
+      "category": "F2L",
+      "algorithm": "R U2 R' U' R U R'",
+      "scramble": "R U' R' U R U2 R'"
+    },
+    {
+      "id": "f2l-20",
+      "name": "F2L Case 20",
+      "category": "F2L",
+      "algorithm": "L' U2 L U L' U' L",
+      "scramble": "L' U L U' L' U2 L"
+    },
+    {
+      "id": "oll-1",
+      "name": "OLL 1",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-2",
+      "name": "OLL 2",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-3",
+      "name": "OLL 3",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-4",
+      "name": "OLL 4",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-5",
+      "name": "OLL 5",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-6",
+      "name": "OLL 6",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-7",
+      "name": "OLL 7",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-8",
+      "name": "OLL 8",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-9",
+      "name": "OLL 9",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-10",
+      "name": "OLL 10",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-11",
+      "name": "OLL 11",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-12",
+      "name": "OLL 12",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-13",
+      "name": "OLL 13",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-14",
+      "name": "OLL 14",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-15",
+      "name": "OLL 15",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-16",
+      "name": "OLL 16",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-17",
+      "name": "OLL 17",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-18",
+      "name": "OLL 18",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-19",
+      "name": "OLL 19",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-20",
+      "name": "OLL 20",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-21",
+      "name": "OLL 21",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-22",
+      "name": "OLL 22",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-23",
+      "name": "OLL 23",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-24",
+      "name": "OLL 24",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-25",
+      "name": "OLL 25",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-26",
+      "name": "OLL 26",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-27",
+      "name": "OLL 27",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-28",
+      "name": "OLL 28",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-29",
+      "name": "OLL 29",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-30",
+      "name": "OLL 30",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-31",
+      "name": "OLL 31",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-32",
+      "name": "OLL 32",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-33",
+      "name": "OLL 33",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-34",
+      "name": "OLL 34",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-35",
+      "name": "OLL 35",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-36",
+      "name": "OLL 36",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-37",
+      "name": "OLL 37",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-38",
+      "name": "OLL 38",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-39",
+      "name": "OLL 39",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-40",
+      "name": "OLL 40",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-41",
+      "name": "OLL 41",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-42",
+      "name": "OLL 42",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-43",
+      "name": "OLL 43",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-44",
+      "name": "OLL 44",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-45",
+      "name": "OLL 45",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-46",
+      "name": "OLL 46",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-47",
+      "name": "OLL 47",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-48",
+      "name": "OLL 48",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-49",
+      "name": "OLL 49",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-50",
+      "name": "OLL 50",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-51",
+      "name": "OLL 51",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-52",
+      "name": "OLL 52",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-53",
+      "name": "OLL 53",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-54",
+      "name": "OLL 54",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-55",
+      "name": "OLL 55",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-56",
+      "name": "OLL 56",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "oll-57",
+      "name": "OLL 57",
+      "category": "OLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "pll-1",
+      "name": "PLL 1",
+      "category": "PLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "pll-2",
+      "name": "PLL 2",
+      "category": "PLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "pll-3",
+      "name": "PLL 3",
+      "category": "PLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "pll-4",
+      "name": "PLL 4",
+      "category": "PLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "pll-5",
+      "name": "PLL 5",
+      "category": "PLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "pll-6",
+      "name": "PLL 6",
+      "category": "PLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "pll-7",
+      "name": "PLL 7",
+      "category": "PLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "pll-8",
+      "name": "PLL 8",
+      "category": "PLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "pll-9",
+      "name": "PLL 9",
+      "category": "PLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "pll-10",
+      "name": "PLL 10",
+      "category": "PLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "pll-11",
+      "name": "PLL 11",
+      "category": "PLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "pll-12",
+      "name": "PLL 12",
+      "category": "PLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "pll-13",
+      "name": "PLL 13",
+      "category": "PLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "pll-14",
+      "name": "PLL 14",
+      "category": "PLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "pll-15",
+      "name": "PLL 15",
+      "category": "PLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "pll-16",
+      "name": "PLL 16",
+      "category": "PLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "pll-17",
+      "name": "PLL 17",
+      "category": "PLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "pll-18",
+      "name": "PLL 18",
+      "category": "PLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "pll-19",
+      "name": "PLL 19",
+      "category": "PLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "pll-20",
+      "name": "PLL 20",
+      "category": "PLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "pll-21",
+      "name": "PLL 21",
+      "category": "PLL",
+      "algorithm": "TODO",
+      "scramble": "TODO"
+    },
+    {
+      "id": "roux-sb1",
+      "name": "Roux SB1",
+      "category": "Roux",
+      "algorithm": "M' U M",
+      "scramble": "M' U' M"
+    },
+    {
+      "id": "roux-sb2",
+      "name": "Roux SB2",
+      "category": "Roux",
+      "algorithm": "M U2 M",
+      "scramble": "M U2 M"
+    },
+    {
+      "id": "lbl-edge",
+      "name": "LBL Edge Insert",
+      "category": "LBL",
+      "algorithm": "U R U' R' U' F' U F",
+      "scramble": "R U R' U' F' U F"
+    },
+    {
+      "id": "lbl-corner",
+      "name": "LBL Corner Insert",
+      "category": "LBL",
+      "algorithm": "R U R' U'",
+      "scramble": "U R U' R'"
+    }
+  ]
+}
